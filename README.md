@@ -61,7 +61,7 @@ Before going fully live:
 1. Confirm the real domain and update every `og:url` meta tag (currently placeholder `https://mecodex.com/...`) plus `robots.txt`/`sitemap.xml`.
 2. Wire `contact.html`'s form (and `insights.html`'s notify form) to a real backend — see `docs/TASKS.md`.
 3. Replace the `#` social links in the footer with real profile URLs.
-4. Confirm `hello@mecodex.com` is a real, monitored inbox.
+4. Confirm `mecoodex@gmail.com` is a real, monitored inbox.
 
 ## Project memory
 

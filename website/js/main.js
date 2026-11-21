@@ -183,7 +183,7 @@
         // contain &, #, and newlines, all of which would otherwise truncate the
         // mailto URL at the first offending character.
         var mailto =
-          "mailto:hello@mecodex.com" +
+          "mailto:mecoodex@gmail.com" +
           "?subject=" + encodeURIComponent(field("subject")) +
           "&body=" + encodeURIComponent(body);
 
@@ -665,7 +665,7 @@
       var emailInput = newsletterForm.querySelector('[name="email"]');
       var address = emailInput ? emailInput.value.trim() : "";
       window.location.href =
-        "mailto:hello@mecodex.com" +
+        "mailto:mecoodex@gmail.com" +
         "?subject=" + encodeURIComponent(arabic
           ? "أبلغوني بمقالات MeCodex الجديدة"
           : "Notify me about new MeCodex insights") +

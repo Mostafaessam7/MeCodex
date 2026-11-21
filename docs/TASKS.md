@@ -2,7 +2,7 @@
 
 ## Current
 - **Blocking, client-only:** real profile URLs for the footer LinkedIn/GitHub/X links — still `href="#"` on all 9 pages. These can't be guessed: a handle inferred from a name can land on a stranger's profile, and either way it ships a wrong or dead link on a live public site.
-- Confirm `hello@mecodex.com` is a real, monitored inbox — **now load-bearing**, since both forms hand off to it directly (v10).
+- Confirm `mecoodex@gmail.com` is a real, monitored inbox — **now load-bearing**, since both forms hand off to it directly (v10).
 - Optional upgrade, no longer blocking: a Formspree (or similar) endpoint for `contact.html` / `insights.html`. As of v10 both forms genuinely deliver via a `mailto:` handoff, so this is a polish step (in-page submit, no mail client needed) rather than the gap it used to be. To switch, POST the existing fields — the markup already carries correct `name` attributes.
 
 ## Next

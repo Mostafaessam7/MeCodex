@@ -72,7 +72,7 @@
   "FAQ": "الأسئلة الشائعة",
   "Careers": "الوظائف",
   "Insights": "مقالات",
-  "hello@mecodex.com": "hello@mecodex.com",
+  "mecoodex@gmail.com": "mecoodex@gmail.com",
   "Remote-first / Cairo, Egypt": "العمل عن بُعد أولًا / القاهرة، مصر",
   "&copy; <span data-current-year>2026</span> MeCodex. All rights reserved.": "&copy; <span data-current-year>2026</span> MeCodex. جميع الحقوق محفوظة.",
   "Built for ambitious teams.": "صُمّم للفرق الطموحة.",
@@ -112,7 +112,7 @@
   "Experience working directly with clients or stakeholders, not just tickets": "خبرة في العمل مباشرة مع العملاء أو أصحاب المصلحة، لا عبر المهام فقط",
   "Solid instincts for testing, code review, and maintainable architecture": "حسّ متين في الاختبار ومراجعة الكود والمعمارية القابلة للصيانة",
   "Apply for this Role": "قدّم على هذه الوظيفة",
-  "Send a CV or portfolio link to hello@mecodex.com.": "أرسل سيرتك الذاتية أو رابط أعمالك إلى hello@mecodex.com.",
+  "Send a CV or portfolio link to mecoodex@gmail.com.": "أرسل سيرتك الذاتية أو رابط أعمالك إلى mecoodex@gmail.com.",
   "Product Designer": "مصمم منتجات",
   "Own UX and UI for client projects from early wireframes to shipped interface": "امتلاك تجربة المستخدم وواجهته في مشاريع العملاء من المخططات الأولية حتى الواجهة المُطلقة",
   "Collaborate closely with engineers during the build, not just hand off a file": "التعاون الوثيق مع المهندسين خلال البناء، لا مجرد تسليم ملف",
@@ -157,7 +157,7 @@
   "Tell us a bit about your project, timeline, and budget.": "أخبرنا قليلًا عن مشروعك وجدوله الزمني وميزانيته.",
   "Send Message": "إرسال الرسالة",
   "Sending opens your email app with the message filled in, ready to send.": "يفتح الإرسال تطبيق البريد لديك والرسالة جاهزة للإرسال.",
-  "Thanks! Your email app should have opened with the message ready to send. If it didn&rsquo;t, copy your message above and email it to <a class=\"text-link\" href=\"mailto:hello@mecodex.com\">hello@mecodex.com</a> instead.": "شكرًا! من المفترض أن يكون تطبيق البريد قد فُتح والرسالة جاهزة للإرسال. إن لم يحدث ذلك، فانسخ رسالتك أعلاه وأرسلها إلى <a class=\"text-link\" href=\"mailto:hello@mecodex.com\">hello@mecodex.com</a>.",
+  "Thanks! Your email app should have opened with the message ready to send. If it didn&rsquo;t, copy your message above and email it to <a class=\"text-link\" href=\"mailto:mecoodex@gmail.com\">mecoodex@gmail.com</a> instead.": "شكرًا! من المفترض أن يكون تطبيق البريد قد فُتح والرسالة جاهزة للإرسال. إن لم يحدث ذلك، فانسخ رسالتك أعلاه وأرسلها إلى <a class=\"text-link\" href=\"mailto:mecoodex@gmail.com\">mecoodex@gmail.com</a>.",
   "FAQ — MeCodex": "الأسئلة الشائعة — MeCodex",
   "Answers to the questions ambitious teams usually ask MeCodex about pricing, timelines, technology, communication, and how we work.": "إجابات عن الأسئلة التي تطرحها الفرق الطموحة عادةً على MeCodex حول التسعير والجداول الزمنية والتقنيات والتواصل وطريقة عملنا.",
   "Answers to the questions ambitious teams usually ask us about pricing, timelines, technology, and how we work.": "إجابات عن الأسئلة التي تطرحها علينا الفرق الطموحة عادةً حول التسعير والجداول الزمنية والتقنيات وطريقة عملنا.",
@@ -384,5 +384,7 @@
   "A flexible monthly allocation of hours for maintenance, support, and small features. Best for live products post-launch.": "رصيد شهري مرن من الساعات للصيانة والدعم والميزات الصغيرة. الأنسب للمنتجات القائمة بعد الإطلاق.",
   "// not sure yet?": "// لست متأكدًا بعد؟",
   "Not sure which service fits?": "لست متأكدًا أي خدمة تناسبك؟",
-  "Send us a short brief and we'll recommend the right scope and engagement model — no obligation.": "أرسل لنا موجزًا قصيرًا وسنوصي بالنطاق ونموذج التعاون المناسبين — دون أي التزام."
+  "Send us a short brief and we'll recommend the right scope and engagement model — no obligation.": "أرسل لنا موجزًا قصيرًا وسنوصي بالنطاق ونموذج التعاون المناسبين — دون أي التزام.",
+  "Prefer email or a phone call? Here's how to reach us directly, and where we're based.": "تفضّل البريد الإلكتروني أو مكالمة هاتفية؟ إليك طرق التواصل معنا مباشرة، ومقرّنا.",
+  "Phone": "الهاتف"
 }
