@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Arena — MeCodex</title>
+<meta name="description" content="Arena is a system for football pitch owners, academies and league organisers: online pitch booking, tournaments, event tickets with QR codes and a public page for your venue, in Arabic and English.">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="Arena — MeCodex">
+<meta property="og:description" content="Arena is a system for football pitch owners, academies and league organisers: online pitch booking, tournaments, event tickets with QR codes and a public page for your venue, in Arabic and English.">
+<meta property="og:image" content="assets/img/mecodex-social-cover-linkedin.png">
+<meta property="og:url" content="https://mostafaessam7.github.io/MeCodex/arena.html">
+<link rel="alternate" hreflang="en" href="https://mostafaessam7.github.io/MeCodex/arena.html">
+<link rel="alternate" hreflang="ar" href="https://mostafaessam7.github.io/MeCodex/ar/arena.html">
+<link rel="alternate" hreflang="x-default" href="https://mostafaessam7.github.io/MeCodex/arena.html">
+
+<link rel="icon" href="assets/img/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/img/mecodex-favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="assets/img/mecodex-favicon-192.png">
+<link rel="icon" type="image/png" sizes="512x512" href="assets/img/mecodex-favicon-512.png">
+<link rel="apple-touch-icon" href="assets/img/mecodex-favicon-192.png">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to content</a>
+<canvas class="bg-particles" aria-hidden="true"></canvas>
+
+<header class="site-header">
+  <div class="scroll-progress" aria-hidden="true"></div>
+  <div class="container">
+    <a class="brand" href="index.html" aria-label="MeCodex home">
+      <img src="assets/img/mecodex-logo-for-dark-bg.svg" alt="MeCodex" width="164" height="30">
+    </a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation menu">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="primary-nav" id="primary-nav" aria-label="Primary">
+      <div class="container">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li class="nav-has-menu">
+            <a href="services.html">Services</a>
+            <div class="nav-menu" aria-label="Services quick links">
+              <a class="nav-menu-item" href="services.html#web-development"><span class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 9h18"/><path d="M8 21h8"/><path d="M12 18v3"/></svg></span><span>Web Development</span></a>
+              <a class="nav-menu-item" href="services.html#mobile-app-development"><span class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg></span><span>Mobile Apps</span></a>
+              <a class="nav-menu-item" href="services.html#custom-software"><span class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.6a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg></span><span>Custom Software</span></a>
+              <a class="nav-menu-item" href="services.html#maintenance-support"><span class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20V10"/><path d="M18 20V4"/><path d="M6 20v-4"/></svg></span><span>Maintenance</span></a>
+            </div>
+          </li>
+          <li><a href="portfolio.html">Work</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+    <div class="header-actions">
+      <a class="lang-switch" href="ar/arena.html" lang="ar" hreflang="ar">العربية</a>
+      <a class="btn btn-primary btn-sm header-cta-desktop" href="contact.html">Get in Touch</a>
+    </div>
+  </div>
+</header>
+
+<main id="main-content">
+
+  <section class="section" style="padding-top: var(--space-2xl);">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow">Arena</p>
+        <h1 class="word-reveal">Fill your pitches and run your tournaments without the phone calls.</h1>
+        <p class="lead">Players book a pitch online, your desk sees the whole day on one screen, and your tournaments have standings, scorers and tickets. For pitch owners, football academies and league organisers.</p>
+        <div class="hero-ctas">
+          <a class="btn btn-primary" href="https://wa.me/201007477808?text=Arena%20demo" target="_blank" rel="noopener">Book a demo on WhatsApp</a>
+          <a class="btn btn-secondary" href="products.html">See all products</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="section-divider reveal" aria-hidden="true"><span class="divider-line"></span></div>
+
+  <section class="section" style="padding-top:0;" id="features">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow">What it fixes</p>
+        <h2>What venue owners and organisers tell us, and what Arena does.</h2>
+      </div>
+      <div class="grid engagement-grid">
+        <div class="engagement-card bracket-frame reveal">
+          <span class="eng-mark">/ Booking</span>
+          <h3>The phone ringing all day for bookings</h3>
+          <p>Players see free hours and book online, up to two weeks ahead. Your staff book walk-ins from the same schedule.</p>
+        </div>
+        <div class="engagement-card bracket-frame reveal">
+          <span class="eng-mark">/ No clashes</span>
+          <h3>Two teams turning up for the same hour</h3>
+          <p>One hour can only be booked once, even when two people book at the same moment.</p>
+        </div>
+        <div class="engagement-card bracket-frame reveal">
+          <span class="eng-mark">/ Prices</span>
+          <h3>Peak hours sold at the normal price</h3>
+          <p>A price per hour for each pitch, with a higher price from the hour you choose.</p>
+        </div>
+        <div class="engagement-card bracket-frame reveal">
+          <span class="eng-mark">/ Tournaments</span>
+          <h3>Standings kept on a whiteboard</h3>
+          <p>Teams, players, matches and results, with standings and top scorers updated for you.</p>
+        </div>
+        <div class="engagement-card bracket-frame reveal">
+          <span class="eng-mark">/ Tickets</span>
+          <h3>Gate entry you can't control</h3>
+          <p>Tickets for your events, each with a QR code your gate staff scan at the entrance.</p>
+        </div>
+        <div class="engagement-card bracket-frame reveal">
+          <span class="eng-mark">/ Your page</span>
+          <h3>No place online that is yours</h3>
+          <p>A public page in Arabic and English with your pitches, prices, upcoming events and results, in your own colours.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="section-divider reveal" aria-hidden="true"><span class="divider-line"></span></div>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow">How you start</p>
+        <h2>From the first call to online bookings.</h2>
+      </div>
+      <div class="grid engagement-grid">
+        <div class="engagement-card bracket-frame reveal">
+          <span class="eng-mark">/ 01</span>
+          <h3>A short demo</h3>
+          <p>We go through how bookings and events work at your venue today.</p>
+        </div>
+        <div class="engagement-card bracket-frame reveal">
+          <span class="eng-mark">/ 02</span>
+          <h3>Setup with your venue</h3>
+          <p>Your pitches, sizes, opening hours, prices and staff, ready before you share the link.</p>
+        </div>
+        <div class="engagement-card bracket-frame reveal">
+          <span class="eng-mark">/ 03</span>
+          <h3>Share your page</h3>
+          <p>Your staff are trained, and you share your booking page with your players.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="section-divider reveal" aria-hidden="true"><span class="divider-line"></span></div>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow">Questions</p>
+        <h2>Before you book a demo.</h2>
+      </div>
+      <div class="accordion reveal">
+
+        <div class="accordion-item">
+          <h2 class="accordion-heading">
+            <button class="accordion-trigger" aria-expanded="false" aria-controls="arena-q1-panel" id="arena-q1-trigger">
+              <span>How do players pay for a booking?</span>
+              <span class="accordion-icon" aria-hidden="true"></span>
+            </button>
+          </h2>
+          <div class="accordion-panel" id="arena-q1-panel" role="region" aria-labelledby="arena-q1-trigger">
+            <div class="accordion-panel-inner">
+              <p>Players pay at the pitch. The booking holds the hour and fixes the price when it is made.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <h2 class="accordion-heading">
+            <button class="accordion-trigger" aria-expanded="false" aria-controls="arena-q2-panel" id="arena-q2-trigger">
+              <span>Can it run more than one venue?</span>
+              <span class="accordion-icon" aria-hidden="true"></span>
+            </button>
+          </h2>
+          <div class="accordion-panel" id="arena-q2-panel" role="region" aria-labelledby="arena-q2-trigger">
+            <div class="accordion-panel-inner">
+              <p>Yes. One account can hold several venues and pitches, and each staff member gets their own role, from owner to gate staff.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <h2 class="accordion-heading">
+            <button class="accordion-trigger" aria-expanded="false" aria-controls="arena-q3-panel" id="arena-q3-trigger">
+              <span>How much does it cost?</span>
+              <span class="accordion-icon" aria-hidden="true"></span>
+            </button>
+          </h2>
+          <div class="accordion-panel" id="arena-q3-panel" role="region" aria-labelledby="arena-q3-trigger">
+            <div class="accordion-panel-inner">
+              <p>There is a free plan for a small venue, and monthly plans for more pitches, tournaments and staff. Message us and we'll send the current prices.</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <div class="section-divider reveal" aria-hidden="true"><span class="divider-line"></span></div>
+
+  <section class="section">
+    <div class="container">
+      <div class="cta-panel bracket-frame reveal">
+        <div>
+          <p class="cta-panel-meta">// see your venue in it</p>
+          <h2>Tell us about your pitches. We'll show you your booking page.</h2>
+        </div>
+        <div class="cta-panel-actions">
+          <p>A short demo, no commitment.</p>
+          <a class="btn btn-primary" href="https://wa.me/201007477808?text=Arena%20demo" target="_blank" rel="noopener">Book a demo on WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<button class="scroll-top" type="button" aria-label="Scroll back to top">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5"/><path d="m5 12 7-7 7 7"/></svg>
+</button>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-top reveal">
+      <div class="footer-brand">
+        <img src="assets/img/mecodex-logo-for-dark-bg.svg" alt="MeCodex" width="150" height="27">
+        <p>A software development studio building web, mobile, and custom software for ambitious teams.</p>
+        <div class="social-row">
+          <a href="https://www.linkedin.com/company/mecodex/" target="_blank" rel="noopener" aria-label="MeCodex on LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5C4.98 4.88 3.9 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1s2.48 1.12 2.48 2.5zM.24 8.25h4.5V23h-4.5V8.25zM8.5 8.25h4.31v2.02h.06c.6-1.13 2.06-2.32 4.24-2.32 4.53 0 5.37 2.98 5.37 6.86V23h-4.5v-6.98c0-1.66-.03-3.8-2.32-3.8-2.32 0-2.68 1.81-2.68 3.68V23h-4.5V8.25z"/></svg></a>
+          <a href="https://www.facebook.com/mecodex/" target="_blank" rel="noopener" aria-label="MeCodex on Facebook"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M24 12.07C24 5.41 18.63 0 12 0S0 5.41 0 12.07C0 18.1 4.39 23.1 10.13 24v-8.44H7.08v-3.49h3.05V9.41c0-3.02 1.79-4.69 4.53-4.69 1.31 0 2.68.24 2.68.24v2.97h-1.51c-1.49 0-1.96.93-1.96 1.89v2.25h3.33l-.53 3.49h-2.8V24C19.61 23.1 24 18.1 24 12.07z"/></svg></a>
+          <a href="https://www.instagram.com/mecodex.dev/" target="_blank" rel="noopener" aria-label="MeCodex on Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.6" cy="6.4" r="1" fill="currentColor" stroke="none"/></svg></a>
+          <a href="https://www.tiktok.com/@mecodex.dev" target="_blank" rel="noopener" aria-label="MeCodex on TikTok"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.6 0h-3.95v16.27a3.35 3.35 0 1 1-2.4-3.21V9.03a7.3 7.3 0 1 0 6.35 7.24V8.02a9.1 9.1 0 0 0 5.4 1.75V5.83A5.4 5.4 0 0 1 16.6 0z"/></svg></a>
+        </div>
+      </div>
+      <nav class="footer-col" aria-label="Site">
+        <h4>Site</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="portfolio.html">Work</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <nav class="footer-col" aria-label="Company">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="products.html">Products</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+          <li><a href="careers.html">Careers</a></li>
+          <li><a href="insights.html">Insights</a></li>
+        </ul>
+      </nav>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="mailto:mecoodex@gmail.com">mecoodex@gmail.com</a></li>
+          <li><a href="tel:+201007477808">01007477808</a></li>
+          <li>Remote-first / Cairo, Egypt</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; <span data-current-year>2026</span> MeCodex. All rights reserved.</p>
+      <p>Built for ambitious teams.</p>
+      <p class="footer-meta">// MeCodex — Engineering Studio</p>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

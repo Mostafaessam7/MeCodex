@@ -135,3 +135,9 @@
 - Not given pages: POS (same market as PosFlow), Subscription Tracker (consumer app, no paid plans).
 - Sitemap: 10 new entries (5 pages × 2 languages). `i18n/ar.json`: 171 new Modern Standard Arabic strings.
 - Verified in the browser pane: all 12 new/changed product pages (EN + AR) load, every internal link returns 200, RTL on the Arabic pages, no horizontal overflow on a 375px phone, no console errors.
+
+## v14 — Real social links, clinic and Arena pages (2026-12-12)
+- Footer social icons now point to the real profiles, checked open in a browser first: LinkedIn `company/mecodex`, Facebook `mecodex`, Instagram `mecodex.dev`, TikTok `@mecodex.dev` (view-only query strings dropped). GitHub and X were removed: there are no company profiles for them. Same change on the contact page's own icon row. No `href="#"` left anywhere.
+- New product pages `clinic-manager.html` (beauty clinics, from `My-Clinic-main`) and `arena.html` (pitch booking and tournaments, from `Arena`), with Arabic copies, sitemap entries and 79 new strings. The products page lists them right after Gym Manager.
+- Left out on purpose: patient reminders, online patient booking and multiple branches (clinic); online payment for bookings and a mobile app (Arena). Arena's FAQ mentions the free plan without printing the paid prices.
+- Verified in the browser pane: all 32 pages (EN + AR) load, every internal link returns 200, the footer carries only the four real profile links, no console errors.

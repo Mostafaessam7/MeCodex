@@ -1,9 +1,7 @@
 # Tasks
 
 ## Current
-- Confirm 01007477808 is on WhatsApp: every product page (v12–v13) sends demo requests there.
 - Add a short demo video to `gym-manager.html` (the recording exists outside the repo, `Demo-Videos/5-gym-manager.mp4`, 14 MB; host it on YouTube or compress it first).
-- **Blocking, client-only:** real profile URLs for the footer LinkedIn/GitHub/X links — still `href="#"` on all 15 pages. These can't be guessed: a handle inferred from a name can land on a stranger's profile, and either way it ships a wrong or dead link on a live public site.
 - Confirm `mecoodex@gmail.com` is a real, monitored inbox — **now load-bearing**, since both forms hand off to it directly (v10).
 - Optional upgrade, no longer blocking: a Formspree (or similar) endpoint for `contact.html` / `insights.html`. As of v10 both forms genuinely deliver via a `mailto:` handoff, so this is a polish step (in-page submit, no mail client needed) rather than the gap it used to be. To switch, POST the existing fields — the markup already carries correct `name` attributes.
 
@@ -16,6 +14,8 @@
 - If a custom domain (e.g. `mecodex.com`) is bought later, add a `CNAME` file to `website/` and update every `og:url` + `robots.txt`/`sitemap.xml` from the current `https://mostafaessam7.github.io/MeCodex/` back to the real domain. Client confirmed (2026-08-21) no domain purchase planned soon — current GitHub Pages URL is the real, final one for now.
 
 ## Completed
+- WhatsApp on 01007477808 confirmed by the owner (2026-12-12); every product page sends demo requests there.
+- Real footer social links (v14): LinkedIn, Facebook, Instagram, TikTok on every page.
 - Arabic version (v10 → v11): `website/ar/`, all 8 pages right to left, generated from the English pages plus `i18n/ar.json` by `node i18n/build-arabic.mjs` (fails on untranslated text). Header language switch, `hreflang`, sitemap entries, logical-property CSS, Arabic font. See `docs/WORK_LOG.md` v11.
 - Deployed live on GitHub Pages: repo [`Mostafaessam7/MeCodex`](https://github.com/Mostafaessam7/MeCodex) (public), auto-deploy via `.github/workflows/deploy.yml` (GitHub Actions → Pages, serves `website/` only) on every push to `main`. Live at **https://mostafaessam7.github.io/MeCodex/**. Updated every `og:url`, `robots.txt`, and `sitemap.xml` from the placeholder `mecodex.com` to this real URL (mailto emails left untouched — those are the company inbox, unrelated to hosting domain).
 - Project hygiene pass: added `website/404.html` (branded not-found page, `noindex`), `website/robots.txt`, `website/sitemap.xml` (all 8 real pages), root `README.md` (structure/run/deploy instructions), and initialized a git repo at the project root (`ecomus-package/` excluded via `.gitignore` — large read-only vendor template, not part of the live site) with an initial commit.

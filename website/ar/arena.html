@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Arena — MeCodex</title>
+<meta name="description" content="Arena نظام لأصحاب ملاعب كرة القدم والأكاديميات ومنظمي الدوريات: حجز الملاعب عبر الإنترنت والبطولات وتذاكر الفعاليات برمز QR وصفحة عامة لمكانك، بالعربية والإنجليزية.">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="Arena — MeCodex">
+<meta property="og:description" content="Arena نظام لأصحاب ملاعب كرة القدم والأكاديميات ومنظمي الدوريات: حجز الملاعب عبر الإنترنت والبطولات وتذاكر الفعاليات برمز QR وصفحة عامة لمكانك، بالعربية والإنجليزية.">
+<meta property="og:image" content="../assets/img/mecodex-social-cover-linkedin.png">
+<meta property="og:url" content="https://mostafaessam7.github.io/MeCodex/ar/arena.html">
+<link rel="alternate" hreflang="en" href="https://mostafaessam7.github.io/MeCodex/arena.html">
+<link rel="alternate" hreflang="ar" href="https://mostafaessam7.github.io/MeCodex/ar/arena.html">
+<link rel="alternate" hreflang="x-default" href="https://mostafaessam7.github.io/MeCodex/arena.html">
+
+<link rel="icon" href="../assets/img/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="../assets/img/mecodex-favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="../assets/img/mecodex-favicon-192.png">
+<link rel="icon" type="image/png" sizes="512x512" href="../assets/img/mecodex-favicon-512.png">
+<link rel="apple-touch-icon" href="../assets/img/mecodex-favicon-192.png">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+<a class="skip-link" href="#main-content">انتقل إلى المحتوى</a>
+<canvas class="bg-particles" aria-hidden="true"></canvas>
+
+<header class="site-header">
+  <div class="scroll-progress" aria-hidden="true"></div>
+  <div class="container">
+    <a class="brand" href="index.html" aria-label="الصفحة الرئيسية لـ MeCodex">
+      <img src="../assets/img/mecodex-logo-for-dark-bg.svg" alt="MeCodex" width="164" height="30">
+    </a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="primary-nav" aria-label="فتح قائمة التنقل أو إغلاقها">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="primary-nav" id="primary-nav" aria-label="التنقل الرئيسي">
+      <div class="container">
+        <ul>
+          <li><a href="index.html">الرئيسية</a></li>
+          <li><a href="about.html">من نحن</a></li>
+          <li class="nav-has-menu">
+            <a href="services.html">خدماتنا</a>
+            <div class="nav-menu" aria-label="روابط سريعة للخدمات">
+              <a class="nav-menu-item" href="services.html#web-development"><span class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 9h18"/><path d="M8 21h8"/><path d="M12 18v3"/></svg></span><span>تطوير الويب</span></a>
+              <a class="nav-menu-item" href="services.html#mobile-app-development"><span class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg></span><span>تطبيقات الجوال</span></a>
+              <a class="nav-menu-item" href="services.html#custom-software"><span class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.6a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg></span><span>برمجيات مخصصة</span></a>
+              <a class="nav-menu-item" href="services.html#maintenance-support"><span class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20V10"/><path d="M18 20V4"/><path d="M6 20v-4"/></svg></span><span>الصيانة</span></a>
+            </div>
+          </li>
+          <li><a href="portfolio.html">أعمالنا</a></li>
+          <li><a href="contact.html">تواصل</a></li>
+        </ul>
+      </div>
+    </nav>
+    <div class="header-actions">
+      <a class="lang-switch" href="../arena.html" lang="en" hreflang="en">English</a>
+      <a class="btn btn-primary btn-sm header-cta-desktop" href="contact.html">تواصل معنا</a>
+    </div>
+  </div>
+</header>
+
+<main id="main-content">
+
+  <section class="section" style="padding-top: var(--space-2xl);">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow">Arena</p>
+        <h1 class="word-reveal">املأ ملاعبك وأدِر بطولاتك دون مكالمات لا تنتهي.</h1>
+        <p class="lead">يحجز اللاعبون الملعب عبر الإنترنت، ويرى موظف الاستقبال اليوم كله في شاشة واحدة، ولبطولاتك ترتيب وهدافون وتذاكر. لأصحاب الملاعب وأكاديميات كرة القدم ومنظمي الدوريات.</p>
+        <div class="hero-ctas">
+          <a class="btn btn-primary" href="https://wa.me/201007477808?text=Arena%20demo" target="_blank" rel="noopener">احجز عرضًا تجريبيًا عبر واتساب</a>
+          <a class="btn btn-secondary" href="products.html">كل المنتجات</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="section-divider reveal" aria-hidden="true"><span class="divider-line"></span></div>
+
+  <section class="section" style="padding-top:0;" id="features">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow">ما الذي يحلّه</p>
+        <h2>ما يخبرنا به أصحاب الملاعب والمنظمون، وما يفعله Arena.</h2>
+      </div>
+      <div class="grid engagement-grid">
+        <div class="engagement-card bracket-frame reveal">
+          <span class="eng-mark">/ الحجز</span>
+          <h3>هاتف لا يتوقف عن الرنين طوال اليوم للحجز</h3>
+          <p>يرى اللاعبون الساعات المتاحة ويحجزون عبر الإنترنت حتى أسبوعين مقدمًا، ويحجز موظفوك للحاضرين من الجدول نفسه.</p>
+        </div>
+        <div class="engagement-card bracket-frame reveal">
+          <span class="eng-mark">/ دون تعارض</span>
+          <h3>فريقان يحضران في الساعة نفسها</h3>
+          <p>لا تُحجز الساعة إلا مرة واحدة، حتى لو حجزها شخصان في اللحظة نفسها.</p>
+        </div>
+        <div class="engagement-card bracket-frame reveal">
+          <span class="eng-mark">/ الأسعار</span>
+          <h3>ساعات الذروة تُباع بالسعر العادي</h3>
+          <p>سعر للساعة لكل ملعب، وسعر أعلى بدءًا من الساعة التي تحددها.</p>
+        </div>
+        <div class="engagement-card bracket-frame reveal">
+          <span class="eng-mark">/ البطولات</span>
+          <h3>ترتيب يُكتب على سبورة</h3>
+          <p>الفرق واللاعبون والمباريات والنتائج، مع ترتيب وهدافين يُحدَّثان تلقائيًا.</p>
+        </div>
+        <div class="engagement-card bracket-frame reveal">
+          <span class="eng-mark">/ التذاكر</span>
+          <h3>دخول من البوابة لا تتحكم فيه</h3>
+          <p>تذاكر لفعالياتك، لكل منها رمز QR يمسحه موظفو البوابة عند الدخول.</p>
+        </div>
+        <div class="engagement-card bracket-frame reveal">
+          <span class="eng-mark">/ صفحتك</span>
+          <h3>لا مكان لك على الإنترنت</h3>
+          <p>صفحة عامة بالعربية والإنجليزية فيها ملاعبك وأسعارك وفعالياتك القادمة ونتائجك، بألوانك أنت.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="section-divider reveal" aria-hidden="true"><span class="divider-line"></span></div>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow">كيف تبدأ</p>
+        <h2>من أول مكالمة إلى الحجز عبر الإنترنت.</h2>
+      </div>
+      <div class="grid engagement-grid">
+        <div class="engagement-card bracket-frame reveal">
+          <span class="eng-mark">/ 01</span>
+          <h3>عرض تجريبي قصير</h3>
+          <p>نراجع معك كيف تسير الحجوزات والفعاليات في مكانك اليوم.</p>
+        </div>
+        <div class="engagement-card bracket-frame reveal">
+          <span class="eng-mark">/ 02</span>
+          <h3>التجهيز بملاعبك</h3>
+          <p>ملاعبك ومقاساتها ومواعيد العمل والأسعار والموظفون، جاهزة قبل أن تشارك الرابط.</p>
+        </div>
+        <div class="engagement-card bracket-frame reveal">
+          <span class="eng-mark">/ 03</span>
+          <h3>شارك صفحتك</h3>
+          <p>ندرّب موظفيك، ثم تشارك صفحة الحجز مع لاعبيك.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="section-divider reveal" aria-hidden="true"><span class="divider-line"></span></div>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow">أسئلة</p>
+        <h2>قبل أن تحجز العرض التجريبي.</h2>
+      </div>
+      <div class="accordion reveal">
+
+        <div class="accordion-item">
+          <h2 class="accordion-heading">
+            <button class="accordion-trigger" aria-expanded="false" aria-controls="arena-q1-panel" id="arena-q1-trigger">
+              <span>كيف يدفع اللاعبون ثمن الحجز؟</span>
+              <span class="accordion-icon" aria-hidden="true"></span>
+            </button>
+          </h2>
+          <div class="accordion-panel" id="arena-q1-panel" role="region" aria-labelledby="arena-q1-trigger">
+            <div class="accordion-panel-inner">
+              <p>يدفع اللاعبون في الملعب، والحجز يثبّت الساعة والسعر وقت إجرائه.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <h2 class="accordion-heading">
+            <button class="accordion-trigger" aria-expanded="false" aria-controls="arena-q2-panel" id="arena-q2-trigger">
+              <span>هل يدير أكثر من مكان؟</span>
+              <span class="accordion-icon" aria-hidden="true"></span>
+            </button>
+          </h2>
+          <div class="accordion-panel" id="arena-q2-panel" role="region" aria-labelledby="arena-q2-trigger">
+            <div class="accordion-panel-inner">
+              <p>نعم. يضم الحساب الواحد عدة أماكن وملاعب، ولكل موظف دوره، من المالك حتى موظفي البوابة.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <h2 class="accordion-heading">
+            <button class="accordion-trigger" aria-expanded="false" aria-controls="arena-q3-panel" id="arena-q3-trigger">
+              <span>كم التكلفة؟</span>
+              <span class="accordion-icon" aria-hidden="true"></span>
+            </button>
+          </h2>
+          <div class="accordion-panel" id="arena-q3-panel" role="region" aria-labelledby="arena-q3-trigger">
+            <div class="accordion-panel-inner">
+              <p>توجد باقة مجانية للمكان الصغير، وباقات شهرية لمزيد من الملاعب والبطولات والموظفين. راسلنا وسنرسل لك الأسعار الحالية.</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <div class="section-divider reveal" aria-hidden="true"><span class="divider-line"></span></div>
+
+  <section class="section">
+    <div class="container">
+      <div class="cta-panel bracket-frame reveal">
+        <div>
+          <p class="cta-panel-meta">// شاهد مكانك فيه</p>
+          <h2>أخبرنا عن ملاعبك، وسنريك صفحة الحجز الخاصة بك.</h2>
+        </div>
+        <div class="cta-panel-actions">
+          <p>عرض تجريبي قصير دون أي التزام.</p>
+          <a class="btn btn-primary" href="https://wa.me/201007477808?text=Arena%20demo" target="_blank" rel="noopener">احجز عرضًا تجريبيًا عبر واتساب</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<button class="scroll-top" type="button" aria-label="العودة إلى أعلى الصفحة">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5"/><path d="m5 12 7-7 7 7"/></svg>
+</button>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-top reveal">
+      <div class="footer-brand">
+        <img src="../assets/img/mecodex-logo-for-dark-bg.svg" alt="MeCodex" width="150" height="27">
+        <p>استوديو لتطوير البرمجيات يبني تطبيقات الويب والجوال والبرمجيات المخصصة للفرق الطموحة.</p>
+        <div class="social-row">
+          <a href="https://www.linkedin.com/company/mecodex/" target="_blank" rel="noopener" aria-label="MeCodex on LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5C4.98 4.88 3.9 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1s2.48 1.12 2.48 2.5zM.24 8.25h4.5V23h-4.5V8.25zM8.5 8.25h4.31v2.02h.06c.6-1.13 2.06-2.32 4.24-2.32 4.53 0 5.37 2.98 5.37 6.86V23h-4.5v-6.98c0-1.66-.03-3.8-2.32-3.8-2.32 0-2.68 1.81-2.68 3.68V23h-4.5V8.25z"/></svg></a>
+          <a href="https://www.facebook.com/mecodex/" target="_blank" rel="noopener" aria-label="MeCodex on Facebook"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M24 12.07C24 5.41 18.63 0 12 0S0 5.41 0 12.07C0 18.1 4.39 23.1 10.13 24v-8.44H7.08v-3.49h3.05V9.41c0-3.02 1.79-4.69 4.53-4.69 1.31 0 2.68.24 2.68.24v2.97h-1.51c-1.49 0-1.96.93-1.96 1.89v2.25h3.33l-.53 3.49h-2.8V24C19.61 23.1 24 18.1 24 12.07z"/></svg></a>
+          <a href="https://www.instagram.com/mecodex.dev/" target="_blank" rel="noopener" aria-label="MeCodex on Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.6" cy="6.4" r="1" fill="currentColor" stroke="none"/></svg></a>
+          <a href="https://www.tiktok.com/@mecodex.dev" target="_blank" rel="noopener" aria-label="MeCodex on TikTok"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.6 0h-3.95v16.27a3.35 3.35 0 1 1-2.4-3.21V9.03a7.3 7.3 0 1 0 6.35 7.24V8.02a9.1 9.1 0 0 0 5.4 1.75V5.83A5.4 5.4 0 0 1 16.6 0z"/></svg></a>
+        </div>
+      </div>
+      <nav class="footer-col" aria-label="الموقع">
+        <h4>الموقع</h4>
+        <ul>
+          <li><a href="index.html">الرئيسية</a></li>
+          <li><a href="about.html">من نحن</a></li>
+          <li><a href="services.html">خدماتنا</a></li>
+          <li><a href="portfolio.html">أعمالنا</a></li>
+          <li><a href="contact.html">تواصل</a></li>
+        </ul>
+      </nav>
+      <nav class="footer-col" aria-label="الشركة">
+        <h4>الشركة</h4>
+        <ul>
+          <li><a href="products.html">منتجاتنا</a></li>
+          <li><a href="faq.html">الأسئلة الشائعة</a></li>
+          <li><a href="careers.html">الوظائف</a></li>
+          <li><a href="insights.html">مقالات</a></li>
+        </ul>
+      </nav>
+      <div class="footer-col">
+        <h4>تواصل</h4>
+        <ul>
+          <li><a href="mailto:mecoodex@gmail.com">mecoodex@gmail.com</a></li>
+          <li><a href="tel:+201007477808">01007477808</a></li>
+          <li>العمل عن بُعد أولًا / القاهرة، مصر</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; <span data-current-year>2026</span> MeCodex. جميع الحقوق محفوظة.</p>
+      <p>صُمّم للفرق الطموحة.</p>
+      <p class="footer-meta">// MeCodex — استوديو هندسي</p>
+    </div>
+  </div>
+</footer>
+
+<script src="../js/main.js"></script>
+</body>
+</html>
