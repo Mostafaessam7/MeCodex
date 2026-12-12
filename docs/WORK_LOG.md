@@ -120,3 +120,18 @@
 - **Header on phones**: the switch and the menu button now sit together at the end; with the menu out of the flow, `space-between` had left the toggle in the middle.
 - Verified in a real browser (local http-server), Arabic at 375px and 1280px: direction, font, mirrored header/nav/hero/service rows/process timeline/FAQ accordion, flipped arrows, no horizontal overflow, no failed requests, scripts running (accordion opens, headline reveal runs). English desktop and phone headers checked with the new switch. That pass caught a generator bug, `<script src>` not rewritten for `ar/` (fixed before shipping). The scroll-reveal observers don't fire in that browser pane for English or Arabic, so sections were checked with their reveal state forced on.
 - Files: `i18n/build-arabic.mjs`, `i18n/ar.json`, `website/ar/*` (generated), the 8 English pages, `css/style.css`, `js/main.js`, `sitemap.xml`.
+
+## v12 — Gym Manager product page (2026-12-12)
+- New `website/gym-manager.html` (and generated `ar/gym-manager.html`): the first product page, for selling Gym Manager to gyms. Hero with a WhatsApp demo button, six problem → feature cards, a three-step "how you start", three FAQs (price model without numbers, hardware, data ownership) and a CTA. Built only from existing classes (`section-head`, `engagement-card`, `hero-ctas`, `accordion`, `cta-panel`); no CSS or JS changes.
+- Only features that exist and are tested in Gym Manager are claimed. Online member payments, WhatsApp messages and a member portal are left out until they work on real accounts. No prices: the page says setup fee + monthly fee per branch, quoted after the demo.
+- Linked from the footer "Company" column on every page (header nav stays at 5 items); added to `sitemap.xml` in both languages; 47 Modern Standard Arabic strings in `i18n/ar.json`.
+- The WhatsApp link uses the site's existing mobile number (01007477808) — the owner should confirm that number is on WhatsApp.
+- Verified in the browser pane: English and Arabic at desktop width, English at 375px (no horizontal overflow, accordion opens, no console errors).
+
+## v13 — Products hub and four more product pages (2026-12-12)
+- New `products.html` (hub of all products) and product pages `quarry-erp.html`, `real-estate-crm.html`, `posflow.html`, `online-store.html`, all with generated Arabic copies. Same structure and classes as `gym-manager.html` (hero + WhatsApp demo button, six problem → feature cards, three steps, three FAQs, CTA). No CSS or JS changes.
+- The footer "Company" link is now "Products" (→ `products.html`) on every page instead of "Gym Manager"; product pages link back to the hub.
+- Claims were checked against each project's code and status docs. Left out on purpose: automatic weighbridge reading (Quarry), WhatsApp/AI/mobile app (CRM), ETA e-invoicing — the PosFlow FAQ says "not yet" — and real payment/shipping integrations (store; the FAQ says payment is connected to the client's provider during setup). No prices anywhere.
+- Not given pages: POS (same market as PosFlow), Subscription Tracker (consumer app, no paid plans).
+- Sitemap: 10 new entries (5 pages × 2 languages). `i18n/ar.json`: 171 new Modern Standard Arabic strings.
+- Verified in the browser pane: all 12 new/changed product pages (EN + AR) load, every internal link returns 200, RTL on the Arabic pages, no horizontal overflow on a 375px phone, no console errors.

@@ -29,6 +29,30 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://mostafaessam7.github.io/MeCodex/gym-manager.html</loc>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://mostafaessam7.github.io/MeCodex/products.html</loc>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://mostafaessam7.github.io/MeCodex/quarry-erp.html</loc>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://mostafaessam7.github.io/MeCodex/real-estate-crm.html</loc>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://mostafaessam7.github.io/MeCodex/posflow.html</loc>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://mostafaessam7.github.io/MeCodex/online-store.html</loc>
+    <priority>0.9</priority>
+  </url>
+  <url>
     <loc>https://mostafaessam7.github.io/MeCodex/contact.html</loc>
     <priority>0.8</priority>
   </url>
@@ -59,6 +83,30 @@
   <url>
     <loc>https://mostafaessam7.github.io/MeCodex/ar/faq.html</loc>
     <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mostafaessam7.github.io/MeCodex/ar/gym-manager.html</loc>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://mostafaessam7.github.io/MeCodex/ar/products.html</loc>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://mostafaessam7.github.io/MeCodex/ar/quarry-erp.html</loc>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://mostafaessam7.github.io/MeCodex/ar/real-estate-crm.html</loc>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://mostafaessam7.github.io/MeCodex/ar/posflow.html</loc>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://mostafaessam7.github.io/MeCodex/ar/online-store.html</loc>
+    <priority>0.9</priority>
   </url>
   <url>
     <loc>https://mostafaessam7.github.io/MeCodex/ar/contact.html</loc>
