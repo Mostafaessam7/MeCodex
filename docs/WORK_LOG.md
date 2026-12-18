@@ -141,3 +141,7 @@
 - New product pages `clinic-manager.html` (beauty clinics, from `My-Clinic-main`) and `arena.html` (pitch booking and tournaments, from `Arena`), with Arabic copies, sitemap entries and 79 new strings. The products page lists them right after Gym Manager.
 - Left out on purpose: patient reminders, online patient booking and multiple branches (clinic); online payment for bookings and a mobile app (Arena). Arena's FAQ mentions the free plan without printing the paid prices.
 - Verified in the browser pane: all 32 pages (EN + AR) load, every internal link returns 200, the footer carries only the four real profile links, no console errors.
+
+## v15 — A claim that was not true (2026-12-18)
+- The home page said the average client relationship is "3 yrs+". There are no customers yet, so it now says "7 — Products you can see running in a demo", which the product pages back up. English and Arabic.
+- The product pages were checked for the same problem: none claims a running customer.
