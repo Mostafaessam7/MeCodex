@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://mostafaessam7.github.io/MeCodex/sitemap.xml
+Sitemap: https://mecodex.pages.dev/sitemap.xml

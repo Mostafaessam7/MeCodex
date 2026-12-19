@@ -17,7 +17,7 @@ const here = dirname(fileURLToPath(import.meta.url));
 const site = join(here, "..", "website");
 const out = join(site, "ar");
 const dictPath = join(here, "ar.json");
-const SITE_URL = "https://mostafaessam7.github.io/MeCodex/";
+const SITE_URL = "https://mecodex.pages.dev/";
 
 // 404.html is left out: GitHub Pages serves the one at the site root for every missing path.
 const PAGES = readdirSync(site).filter((f) => f.endsWith(".html") && f !== "404.html").sort();
