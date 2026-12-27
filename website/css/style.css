@@ -213,6 +213,10 @@ h3 { font-size: var(--text-h3); }
 h4 { font-size: 1.02rem; }
 p { color: var(--text-secondary); max-width: 62ch; }
 .lead { font-size: var(--text-body-lg); color: var(--text-secondary); max-width: 54ch; }
+/* The reset takes every margin away, so a heading and the text under it need their own gap */
+h1 + .lead { margin-top: var(--space-md); }
+h2 + .lead, h2 + p { margin-top: var(--space-sm); }
+.lead + .hero-ctas { margin-top: var(--space-lg); }
 
 .eyebrow {
   display: inline-flex;

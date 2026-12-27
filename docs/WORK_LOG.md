@@ -145,3 +145,7 @@
 ## v15 — A claim that was not true (2026-12-18)
 - The home page said the average client relationship is "3 yrs+". There are no customers yet, so it now says "7 — Products you can see running in a demo", which the product pages back up. English and Arabic.
 - The product pages were checked for the same problem: none claims a running customer.
+
+## v16 — Space between headings and text (2026-12-26)
+- On every page but the home hero, the paragraph under an H1/H2 started right where the heading ended (0px measured), and so did the buttons under a product page's intro. Added three gap rules after `.lead` in `css/style.css`; no markup or text changed, so the Arabic pages needed no rebuild.
+- Measured before and after on nine pages (English and Arabic, 390px and 1360px): no horizontal overflow.
