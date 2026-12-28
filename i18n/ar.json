@@ -1,4 +1,5 @@
 {
+  "7": "7",
   "About — MeCodex": "من نحن — MeCodex",
   "MeCodex was founded to help ambitious teams ship reliable software fast. Learn about our mission, values, and the technologies we build with.": "تأسست MeCodex لمساعدة الفرق الطموحة على إطلاق برمجيات موثوقة بسرعة. تعرّف على رسالتنا وقيمنا والتقنيات التي نبني بها.",
   "Our mission, values, and the technologies we build with.": "رسالتنا وقيمنا والتقنيات التي نبني بها.",
@@ -219,7 +220,6 @@
   "Why MeCodex": "لماذا MeCodex",
   "Engineering you can hand the keys to": "هندسة يمكنك أن تسلّمها المفاتيح",
   "Four commitments that shape every engagement, whether it's a two-week fix or a year-long build.": "أربعة التزامات تشكّل كل تعاقد، سواء كان إصلاحًا لأسبوعين أو بناءً يمتد عامًا.",
-  "7": "7",
   "Products you can see running in a demo": "منتجات يمكنك مشاهدتها تعمل في عرض مباشر",
   "Senior engineering team": "فريق هندسي متمرس",
   "Every project is staffed with experienced engineers, not junior hands learning on your budget.": "يتولى كل مشروع مهندسون متمرسون، لا مبتدئون يتعلمون على حساب ميزانيتك.",
@@ -683,5 +683,13 @@
   "See Clinic Manager": "تعرّف على نظام إدارة العيادة",
   "/ Pitch owners, academies and leagues": "/ أصحاب الملاعب والأكاديميات والدوريات",
   "Online pitch booking, tournaments with standings, event tickets with QR codes and a public page for your venue.": "حجز الملاعب عبر الإنترنت، وبطولات بترتيب الفرق، وتذاكر الفعاليات برمز QR، وصفحة عامة لمكانك.",
-  "See Arena": "تعرّف على Arena"
+  "See Arena": "تعرّف على Arena",
+  "A real screen from the system, with sample data.": "شاشة حقيقية من النظام، ببيانات تجريبية.",
+  "Gym Manager dashboard: today's income, active members, check-ins and the last 30 days of revenue": "لوحة تحكم Gym Manager: إيراد اليوم والأعضاء النشطون وتسجيلات الحضور وإيرادات آخر 30 يومًا",
+  "Clinic appointments list with the patient, doctor, service and status of each visit": "قائمة مواعيد العيادة، وفيها المريض والطبيب والخدمة وحالة كل زيارة",
+  "Quarry ERP dashboard: today's dispatches, weighed tons, sales, collections and stock": "لوحة تحكم Quarry ERP: أذون الصرف والأطنان الموزونة والمبيعات والتحصيلات والمخزون لليوم",
+  "Home page of the online store with the newest products and the categories": "الصفحة الرئيسية للمتجر الإلكتروني، وفيها أحدث المنتجات والفئات",
+  "PosFlow sales screen: products on one side, the current invoice and its total on the other": "شاشة البيع في PosFlow: المنتجات في جانب، والفاتورة الحالية وإجماليها في الجانب الآخر",
+  "Real Estate CRM dashboard: leads, deals, sales value and the leads pipeline": "لوحة تحكم Real Estate CRM: العملاء المحتملون والصفقات وقيمة المبيعات ومسار العملاء",
+  "Arena pitch schedule for one day, with the price of every free hour and a desk booking form": "جدول الملاعب ليوم واحد في Arena، وفيه سعر كل ساعة متاحة ونموذج حجز من مكتب الاستقبال"
 }

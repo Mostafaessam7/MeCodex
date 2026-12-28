@@ -1248,6 +1248,11 @@ main { display: block; }
 .best-for strong { color: var(--text-primary); font-family: var(--font-heading); font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.06em; display: block; margin-bottom: 0.3rem; }
 
 .engagement-grid { grid-template-columns: repeat(3, 1fr); }
+/* Screenshot of the product, under its page's heading */
+.product-shot { margin: var(--space-lg) 0 0; }
+.product-shot img { width: 100%; height: auto; border: 1px solid var(--border-strong); border-radius: var(--radius-md); }
+.product-shot figcaption { margin-top: var(--space-xs); font-size: var(--text-caption); color: var(--text-secondary); }
+
 .engagement-card {
   position: relative;
   padding: var(--space-lg);

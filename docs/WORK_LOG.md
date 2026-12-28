@@ -149,3 +149,8 @@
 ## v16 — Space between headings and text (2026-12-26)
 - On every page but the home hero, the paragraph under an H1/H2 started right where the heading ended (0px measured), and so did the buttons under a product page's intro. Added three gap rules after `.lead` in `css/style.css`; no markup or text changed, so the Arabic pages needed no rebuild.
 - Measured before and after on nine pages (English and Arabic, 390px and 1360px): no horizontal overflow.
+
+## v17 — A picture of every product (2026-12-28)
+- The seven product pages described the systems without showing one. Each now has one real screen under its heading, with the line "A real screen from the system, with sample data" (`.product-shot` in `css/style.css`, pictures in `website/assets/img/products/`, 27–63 KB each).
+- Sources: the sales pictures and demo videos kept outside this repo. The login email was painted over on the Gym picture. The PosFlow, CRM and Arena screens are in English on the Arabic pages too.
+- Checked: all 14 pages (English and Arabic) at 1360px and 390px, no horizontal overflow, no missing picture.
